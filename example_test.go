@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/itservtechnology/itoc360-go"
+	"github.com/itoc360/itoc360-go"
 )
 
 // Create a client from a source token held in the environment.

@@ -24,7 +24,7 @@ const (
 
 	// modulePath is this module's import path, used to find its recorded
 	// version in the build info.
-	modulePath = "github.com/itservtechnology/itoc360-go"
+	modulePath = "github.com/itoc360/itoc360-go"
 
 	// eventsPath is the path of the events endpoint under the base URL.
 	eventsPath = "/functions/v1/events"

@@ -1,3 +1,3 @@
-module github.com/itservtechnology/itoc360-go
+module github.com/itoc360/itoc360-go
 
 go 1.22

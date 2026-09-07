@@ -1,7 +1,7 @@
 # ITOC360 Go SDK
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/itservtechnology/itoc360-go.svg)](https://pkg.go.dev/github.com/itservtechnology/itoc360-go)
-[![Test](https://github.com/itservtechnology/itoc360-go/actions/workflows/test.yml/badge.svg)](https://github.com/itservtechnology/itoc360-go/actions/workflows/test.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/itoc360/itoc360-go.svg)](https://pkg.go.dev/github.com/itoc360/itoc360-go)
+[![Test](https://github.com/itoc360/itoc360-go/actions/workflows/test.yml/badge.svg)](https://github.com/itoc360/itoc360-go/actions/workflows/test.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 Go client for the [ITOC360](https://www.itoc360.com) Events API.
@@ -15,7 +15,7 @@ Zero dependencies outside the standard library.
 ## Installation
 
 ```bash
-go get github.com/itservtechnology/itoc360-go
+go get github.com/itoc360/itoc360-go
 ```
 
 Requires Go 1.22 or later.
@@ -30,7 +30,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/itservtechnology/itoc360-go"
+	"github.com/itoc360/itoc360-go"
 )
 
 func main() {
