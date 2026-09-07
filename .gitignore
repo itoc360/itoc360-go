@@ -1,0 +1,16 @@
+# Build output
+/bin/
+*.exe
+
+# Test and coverage output
+*.out
+*.test
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment — never commit tokens
+.env
+.env.*
